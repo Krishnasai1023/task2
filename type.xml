@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<demo>
+	<metadata>
+		<name>SPA Type Demo</name>
+		<description>Sample XML content for testing and demonstration.</description>
+		<version>1.0</version>
+	</metadata>
+	<items>
+		<item id="1">
+			<title>Example Item One</title>
+			<type>text</type>
+			<value>Hello, world.</value>
+		</item>
+		<item id="2">
+			<title>Example Item Two</title>
+			<type>number</type>
+			<value>42</value>
+		</item>
+		<item id="3">
+			<title>Example Item Three</title>
+			<type>boolean</type>
+			<value>true</value>
+		</item>
+	</items>
+</demo>
